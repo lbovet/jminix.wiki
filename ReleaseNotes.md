@@ -57,3 +57,5 @@ Minor improvements:
 **0.8 - 26.10.2009** - Laurent Bovet
 
 Released as open source project.
+
+<p align='right'><img src='https://raw.githubusercontent.com/wiki/lbovet/jminix/images/jminix-cricket.png' /></p>
