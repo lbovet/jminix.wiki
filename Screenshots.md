@@ -13,3 +13,5 @@
 ### HtmlContent Attribute ###
 
 <img src='https://raw.githubusercontent.com/wiki/lbovet/jminix/images/snap012.png' />
+
+<p align='right'><img src='https://raw.githubusercontent.com/wiki/lbovet/jminix/images/jminix-cricket.png' /></p>
