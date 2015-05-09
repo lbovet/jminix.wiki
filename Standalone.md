@@ -1,5 +1,3 @@
-## Standalone Mode
-
 Start your java application to monitor and enable remote monitoring:
 
 ```
