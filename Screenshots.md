@@ -1,15 +1,15 @@
 ### In Browser ###
 
-<img src='http://jminix.googlecode.com/svn/wiki/screenshots/snap011.png' />
+<img src='https://raw.githubusercontent.com/wiki/lbovet/jminix/images/snap011.png' />
 
 ### Inside Eclipse's Browser ###
 
-<img src='http://jminix.googlecode.com/svn/wiki/screenshots/snap013.png' />
+<img src='https://raw.githubusercontent.com/wiki/lbovet/jminix/images/snap013.png' />
 
 ### Invoking an MBean operation ###
 
-<img src='http://jminix.googlecode.com/svn/wiki/screenshots/snap014.png' />
+<img src='https://raw.githubusercontent.com/wiki/lbovet/jminix/images/snap014.png' />
 
 ### HtmlContent Attribute ###
 
-<img src='http://jminix.googlecode.com/svn/wiki/screenshots/snap012.png' />
+<img src='https://raw.githubusercontent.com/wiki/lbovet/jminix/images/snap012.png' />
