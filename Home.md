@@ -223,3 +223,5 @@ For a better look, you can append a parameter to the URL:
 
   * `?skin=embedded`: Removes the margin around the title and content box.
   * `?skin=raw`: Removes the margin, the title and the content border.
+
+<p align='right'><img src='https://raw.githubusercontent.com/wiki/lbovet/jminix/images/jminix-cricket.png' /></p>
