@@ -1,4 +1,4 @@
-<p align='center'><img src='images/jminix-logo.png' /></p>
+<p align='center'><img src='https://raw.githubusercontent.com/wiki/lbovet/jminix/images/jminix-logo.png' /></p>
 
 # Purpose #
 
