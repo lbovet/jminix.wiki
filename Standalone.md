@@ -30,3 +30,4 @@ java -D...VMPARAMS -jar jminix-VERSION.jar 1234
 
 would start the application in standalone mode on port 1234.
 
+<p align='right'><img src='https://raw.githubusercontent.com/wiki/lbovet/jminix/images/jminix-cricket.png' /></p>
