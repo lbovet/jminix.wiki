@@ -1,7 +1,3 @@
-<p align='center'><img src='http://jminix.googlecode.com/svn/wiki/images/jminix-logo.png' /></p>
-
-
-
 # Principle #
 
 We reuse the standard remoting capability of JMX. Each node will export its mbean server with a RMI connector.
