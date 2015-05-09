@@ -1,4 +1,4 @@
-<p align='center'><img src='http://jminix.googlecode.com/svn/wiki/images/jminix-logo.png' /></p>
+<p align='center'><img src='https://raw.githubusercontent.com/wiki/lbovet/jminix/images/jminix-logo.png' /></p>
 
 **1.2.0 - 09.05.2015** - Laurent Bovet
 
