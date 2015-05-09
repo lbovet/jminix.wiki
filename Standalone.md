@@ -1,18 +1,4 @@
-# jminix 
-
-Main documentation under https://code.google.com/p/jminix/
-
 ## Standalone Mode
-
-### Build 
-
-The project is build with maven. Use it as a dependency to embed jminix into your application or execute the jar file for standalone usage.
-
-### Flexable usage
-
-This project provides HTTP based access to JMX MBeans and is embeddable to java (spring) applications. Also, there is a servlet for web servlet containers. 
-
-Addionally, the projects executable jar file can be started to monitor a remote JMX application: 
 
 Start your java application to monitor and enable remote monitoring:
 
