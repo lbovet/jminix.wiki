@@ -1,6 +1,4 @@
-<p align='center'><img src='http://jminix.googlecode.com/svn/wiki/images/jminix-logo.png' /></p>
-
-
+<p align='center'><img src='../images/jminix-logo.png' /></p>
 
 # Purpose #
 
@@ -12,25 +10,6 @@ JMX is the natural way to have access to technical management, e.g. for tuning, 
 
   * Java 1.5+
 
-If you don't use maven to fetch JMiniX's dependencies, you will need the following jars from the Apache Fundation, Noelios Restlet framework, JSon lib, JGroups and Jasypt encryption lib:
-
-```
- +- org.restlet:org.restlet:jar:1.1.5:compile
- +- org.restlet:org.restlet.ext.velocity:jar:1.1.5:compile
- |  \- org.apache.velocity:velocity:jar:1.5:compile
- |     \- oro:oro:jar:2.0.8:compile
- +- com.noelios.restlet:com.noelios.restlet:jar:1.1.5:compile
- +- com.noelios.restlet:com.noelios.restlet.ext.servlet:jar:1.1.5:compile
- +- commons-logging:commons-logging:jar:1.1.1:compile
- +- net.sf.json-lib:json-lib:jar:jdk15:2.2.3:compile
- |  +- commons-lang:commons-lang:jar:2.4:compile
- |  +- commons-beanutils:commons-beanutils:jar:1.7.0:compile
- |  +- commons-collections:commons-collections:jar:3.2:compile
- |  \- net.sf.ezmorph:ezmorph:jar:1.0.6:compile
- +- org.jgroups:jgroups:jar:2.12.1.3.Final:compile
- \- org.jasypt:jasypt:jar:1.8:compile
-```
-
 ## Maven Configuration ##
 
 JMiniX is published in the official [maven repository](http://repo1.maven.org/maven2/org/jminix/jminix/).
@@ -41,11 +20,11 @@ Add the following dependency to your `pom.xml`:
 <dependency>
 	<groupId>org.jminix</groupId>
 	<artifactId>jminix</artifactId>
-	<version>1.0.0</version>
+	<version>1.2.0</version>
 </dependency>
 ```
 
-**NOTE:** You have to refer to the restlet repository since JMiniX relies on this excellent framework:
+**NOTE:** You may have to refer to the restlet repository since JMiniX relies on this excellent framework:
 
 Declare the repository for your project or for a parent project by updating the `pom.xml` file and adding the following code to the `<repositories>` section:
 
@@ -152,6 +131,7 @@ You can embed the miniconsole in any Java app or even in unit test with:
 ```
    new StandaloneMiniConsole(8088);
 ```
+It can also be started as a stand-alone application, see [[Standalone]].
 
 ## Securing Access to the Mini-Console ##
 
@@ -178,7 +158,7 @@ The following `web.xml` example snippet restricts access to the MYAPPL\_ADMIN ro
 
 ## Using in a Clustered Application ##
 
-See ClusterUsage
+See [[ClusterUsage]]
 
 ## Use HTML content in attributes ##
 
@@ -243,5 +223,3 @@ For a better look, you can append a parameter to the URL:
 
   * `?skin=embedded`: Removes the margin around the title and content box.
   * `?skin=raw`: Removes the margin, the title and the content border.
-
-<p align='right'><img src='http://jminix.googlecode.com/svn/wiki/images/jminix-cricket.png' /></p>
