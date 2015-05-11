@@ -1,3 +1,5 @@
+A standalone jar is available on the [https://github.com/lbovet/jminix/releases](release page). 
+
 Start your java application to monitor and enable remote monitoring:
 
 ```
